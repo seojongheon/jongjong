@@ -64,6 +64,3 @@ python crawl.py
 - 과도한 수집은 사이트 운영에 지장을 줄 수 있으며, IP 차단 등의 불이익을 받을 수 있습니다.
 
 =======
-# jongjong
-project for small bussiness
->>>>>>> 572bd1dd2d87321980a2fb6bac8dd01210e2f655
